@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Redirecting to douglascirillo.com</title>
+<meta name="robots" content="noindex">
+<script>
+(function () {
+  var DEST = "https://douglascirillo.com/";
+  var params = new URLSearchParams(window.location.search);
+  if (!params.has("utm_source")) {
+    params.set("utm_source", "dougcirillo");
+    if (!params.has("utm_medium")) params.set("utm_medium", "social");
+    if (!params.has("utm_campaign")) params.set("utm_campaign", "site-evergreen");
+    params.set("utm_content", "root-redirect");
+  }
+  var qs = params.toString();
+  window.location.replace(DEST + (qs ? "?" + qs : ""));
+})();
+</script>
+</head>
+<body>
+<p>This address has moved. Continue to <a href="https://douglascirillo.com/?utm_source=dougcirillo&utm_medium=social&utm_campaign=site-evergreen&utm_content=root-redirect">douglascirillo.com</a>.</p>
+</body>
+</html>
